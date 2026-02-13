@@ -1,0 +1,81 @@
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #ffe9f3 0%, #ffc1e3 100%);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow: hidden;
+}
+
+.sorry-card {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    text-align: center;
+    max-width: 400px;
+    animation: float 4s ease-in-out infinite;
+}
+
+h1 { color: #d63384; font-size: 2.5rem; margin-bottom: 10px; }
+h2 { color: #854d68; font-weight: 400; font-style: italic; }
+p { color: #555; line-height: 1.6; }
+
+.heart-icon {
+    font-size: 50px;
+    margin: 20px 0;
+}
+
+button {
+    background-color: #ff4d94;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: transform 0.2s;
+    margin-top: 20px;
+}
+
+button:hover { transform: scale(1.1); background-color: #ff1a75; }
+
+.hidden { display: none; margin-top: 20px; color: #d63384; font-weight: bold; }
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}
+
+/* Floating small hearts background */
+.small-heart {
+    position: absolute;
+    color: #ff4d94;
+    opacity: 0.6;
+    animation: moveUp 5s linear infinite;
+}
+
+@keyframes moveUp {
+    0% { transform: translateY(100vh) rotate(0deg); opacity: 1; }
+    100% { transform: translateY(-10vh) rotate(360deg); opacity: 0; }
+}
+.button-group {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.secondary-btn {
+    background-color: #f8f9fa;
+    color: #555;
+    border: 1px solid #ddd;
+}
+
+.secondary-btn:hover {
+    background-color: #eee;
+    transform: scale(0.95); /* Shrinks slightly when hovered */
+}
